@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2efe9;
+    color: #2d2a26;
+}
+
+.hintergrund {
+    min-height: 100vh;
+    background-image: url("../pics/regal.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.loginBG {
+    width: min(480px, 100%);
+    padding: 32px 30px;
+    background: rgba(255, 255, 250, 0.94);
+    border: 1px solid rgba(80, 74, 68, 0.15);
+    border-radius: 20px;
+    box-shadow: 0 18px 50px rgba(45, 42, 38, 0.18);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.login-header h2 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+}
+
+.login-header p {
+    margin: 10px auto 0;
+    max-width: 360px;
+    color: #524d4a;
+    line-height: 1.5;
+}
+
+.message {
+    margin: 15px auto 0;
+    max-width: 360px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.message.error {
+    background-color: #ffe6e6;
+    border: 1px solid #ff9999;
+    color: #d32f2f;
+}
+
+.message.success {
+    background-color: #e6f7e6;
+    border: 1px solid #99cc99;
+    color: #2e7d32;
+}
+
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label,
+.radio-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #413d39;
+}
+
+.form-field input {
+    width: 100%;
+    padding: 14px 14px;
+    border: 1px solid #c8c1b8;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 1rem;
+    color: #2d2a26;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-field input:focus {
+    outline: none;
+    border-color: #7a6f6a;
+    box-shadow: 0 0 0 4px rgba(154, 151, 151, 0.15);
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: #413d39;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    width: auto;
+    accent-color: #6a5d57;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #6a5d57;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background: #5b5049;
+    transform: translateY(-1px);
+}
+
+.login-footer {
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.text-link {
+    color: #1a5bff;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.bottom-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.back-link,
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.back-link {
+    background: rgba(158, 151, 151, 0.14);
+    color: #413d39;
+}
+
+.back-link:hover {
+    background: rgba(158, 151, 151, 0.28);
+}
+
+.back-button {
+    background: transparent;
+    color: #413d39;
+    border-color: #c8c1b8;
+}
+
+.back-button:hover {
+    background: rgba(158, 151, 151, 0.14);
+}
+
+@media (max-width: 520px) {
+    .loginBG {
+        padding: 24px 18px;
+    }
+
+    .login-footer,
+    .bottom-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .back-link,
+    .back-button,
+    .text-link {
+        width: 100%;
+    }
+}
